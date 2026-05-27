@@ -1,0 +1,19 @@
+project_id = "scenic-digital-human-system"
+
+[functions.guide-chat]
+verify_jwt = false
+
+[functions.guide-route-recommend]
+verify_jwt = false
+
+[functions.guide-feedback-analyze]
+verify_jwt = false
+
+[functions.knowledge-import]
+verify_jwt = false
+
+[functions.knowledge-retrieval]
+verify_jwt = false
+
+[functions.scenic-analytics]
+verify_jwt = false
